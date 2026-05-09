@@ -1,0 +1,7 @@
+numpy
+requests
+shapely
+contourpy
+pyproj
+pillow
+pyshp
